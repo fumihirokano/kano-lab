@@ -1,6 +1,20 @@
 [
   {
     "year": 2026,
+    "title": "Pigeons rapidly transmit information about predator location through gaze-following",
+    "authors_display": "Mathilde Delacoux, Michael Chimento, Fumihiro Kano",
+    "journal": "PLOS Biology",
+    "volume": "24",
+    "issue": "12",
+    "pages_or_article_number": "e3004106",
+    "doi": "10.1371/journal.pbio.3004106",
+    "url": "https://doi.org/10.1371/journal.pbio.3004106",
+    "publication_type": "Journal article",
+    "author_list_complete": true,
+    "representative": false
+  },
+  {
+    "year": 2026,
     "title": "EVApeCognition: An 18-Year Dataset of Great Ape Cognition",
     "authors_display": "Alejandro Sánchez-Amaro, Sonja J. Ebel van Wijk, Carin Molenaar, et al. (including Fumihiro Kano)",
     "journal": "Scientific Data",
