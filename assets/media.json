@@ -1404,6 +1404,19 @@
     "noteEn": "Headline and original URL confirmed in the contemporary Anthropological Society of Nippon media archive; access may be restricted."
   },
   {
+    "date": "2015",
+    "outlet": "産学協働イノベーション人材育成協議会（C-ENGINE）",
+    "headline": "目は口ほどにモノをいう最新テクノロジーで動物の認知感情を捉える",
+    "url": "https://www.c-engine.org/company-2/first-contact/researcher/fumihiro-kano/",
+    "kind": "profile",
+    "topicJa": "アイトラッキングと動物の認知感情",
+    "topicEn": "Eye tracking and animal cognition and emotion",
+    "noteJa": "掲載日の記載はありません。K-CONNEX採択当時の2015年頃という本人の記憶に基づく年代で、月日は不明です。京都大学熊本サンクチュアリ在籍時の研究者紹介です。",
+    "noteEn": "Approximate year based on the researcher’s recollection of the K-CONNEX adoption period (c. 2015); the publication month and day are unknown. Profile from Kano’s time at Kyoto University’s Kumamoto Sanctuary.",
+    "dateLabelJa": "2015年頃",
+    "dateLabelEn": "c. 2015"
+  },
+  {
     "date": "2014-05-05",
     "outlet": "Scientific American",
     "headline": "What Are You Looking At? Is Gaze-Following Uniquely Human?",
@@ -1492,16 +1505,5 @@
     "kind": "outreach",
     "topicJa": "初期のアイトラッキング",
     "topicEn": "Early eye tracking"
-  },
-  {
-    "date": "undated",
-    "outlet": "産学協働イノベーション人材育成協議会（C-ENGINE）",
-    "headline": "目は口ほどにモノをいう最新テクノロジーで動物の認知感情を捉える",
-    "url": "https://www.c-engine.org/company-2/first-contact/researcher/fumihiro-kano/",
-    "kind": "profile",
-    "topicJa": "アイトラッキングと動物の認知感情",
-    "topicEn": "Eye tracking and animal cognition and emotion",
-    "noteJa": "掲載日の記載がありません。京都大学熊本サンクチュアリ在籍時の研究者紹介です。",
-    "noteEn": "No publication date is shown; a profile from Kano’s time at Kyoto University’s Kumamoto Sanctuary."
   }
 ]

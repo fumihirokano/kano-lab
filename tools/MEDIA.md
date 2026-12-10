@@ -1,6 +1,6 @@
 # Media archive updates
 
-The source of truth is `assets/media.json`. Dates are written as YYYY-MM-DD, YYYY-MM or YYYY when only those details are confirmed, or `undated` if the source has no publication date. The bilingual topic appears in `topicJa` and `topicEn`. Use the original headline and publisher URL, or explicitly label a print-only record as `archive`; optional bilingual source notes describe indirect evidence or access limitations.
+The source of truth is `assets/media.json`. Dates are written as YYYY-MM-DD, YYYY-MM or YYYY when only those details are confirmed, or `undated` if the source has no publication date. When a year is only approximate (for instance based on the researcher’s recollection), use the year alone in `date`, add `dateLabelJa`/`dateLabelEn` such as `2015年頃`/`c. 2015`, and describe the date evidence and uncertainty in the bilingual source notes. Do not invent a month or day. The bilingual topic appears in `topicJa` and `topicEn`. Use the original headline and publisher URL, or explicitly label a print-only record as `archive`; optional bilingual source notes describe indirect evidence or access limitations.
 
 Kinds:
 - `media`: editorial coverage, including journal news/highlights

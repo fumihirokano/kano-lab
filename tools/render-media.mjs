@@ -37,9 +37,9 @@ const render = (files,entries)=>{
       updated[path]=addNav(updated[path]);
     }
     const row=(e,compact)=>{
-      const date=esc(e.date), dateMarkup=e.date==="undated"?`<span class="media-undated">${t("掲載日不明","Date unknown")}</span>`:`<time datetime="${date}">${date}</time>`, topic=esc(ja?e.topicJa:e.topicEn), outlet=esc(e.outlet), headline=esc(e.headline);
+      const date=esc(e.date), dateMarkup=e.date==="undated"?`<span class="media-undated">${t("掲載日不明","Date unknown")}</span>`:`<time datetime="${date}">${esc((ja?e.dateLabelJa:e.dateLabelEn)||e.date)}</time>`, topic=esc(ja?e.topicJa:e.topicEn), outlet=esc(e.outlet), headline=esc(e.headline);
       const category=categories[e.kind][lang], kind=esc(e.kind);
-      const search=esc([e.outlet,e.headline,e.topicJa,e.topicEn,e.date,categories[e.kind].ja,categories[e.kind].en].join(" "));
+      const search=esc([e.outlet,e.headline,e.topicJa,e.topicEn,e.date,e.dateLabelJa,e.dateLabelEn,e.noteJa,e.noteEn,categories[e.kind].ja,categories[e.kind].en].join(" "));
       const linkNote=e.kind==="archive"?t("掲載記録を見る","View coverage record"):t("記事を見る","Read / view");
       return `<li class="media-row"${compact?"":` data-media-entry data-kind="${kind}" data-date="${date}" data-search="${search}"`}>${dateMarkup}<div class="media-content"><p class="media-meta"><span class="media-outlet">${outlet}</span><span class="media-kind">${esc(category)}</span></p>${compact?`<a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${topic} <span aria-hidden="true">↗</span></a><p class="media-topic">${headline}</p>`:`<h3><a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${headline} <span aria-hidden="true">↗</span></a></h3><p class="media-topic">${topic}</p>${e.kind==="archive"?`<p class="media-source-note">${t("当時の紙面の掲載記録。リンク先は大学等の確認資料です。","Contemporary print record; the link leads to the confirming institutional archive, not the original newspaper article.")}</p>`:""}${e.noteJa&&e.noteEn?`<p class="media-source-note">${esc(ja?e.noteJa:e.noteEn)}</p>`:""}`}</div></li>`;
     };
