@@ -11,7 +11,7 @@
     "url": "https://doi.org/10.1371/journal.pbio.3004106",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": false
+    "representative": true
   },
   {
     "year": 2026,
@@ -850,7 +850,7 @@
     "url": "https://doi.org/10.1177/0956797614536402",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": true
+    "representative": false
   },
   {
     "year": 2013,
