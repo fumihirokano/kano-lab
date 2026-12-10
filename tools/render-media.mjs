@@ -14,12 +14,14 @@ const render = (files,entries)=>{
     repost:{ja:"発表の転載",en:"Republished release"},
     archive:{ja:"紙面掲載記録",en:"Print coverage record"},
     outreach:{ja:"研究者による一般向け解説",en:"Researcher-authored outreach"},
+    profile:{ja:"研究者紹介",en:"Researcher profile"},
     activity:{ja:"Instagram・研究室の活動",en:"Instagram / lab activity"}
   };
-  const sort=entries.slice().sort((a,b)=>b.date.localeCompare(a.date));
+  const sort=entries.slice().sort((a,b)=>(a.date==="undated"?"":a.date) < (b.date==="undated"?"":b.date) ? 1 : (a.date==="undated"?"":a.date) > (b.date==="undated"?"":b.date) ? -1 : 0);
+  const yearKey=e=>e.date==="undated"?"undated":e.date.slice(0,4);
   const known=new Set(Object.keys(categories));
   for(const e of sort) {
-    if(!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(e.date)||!known.has(e.kind)||!/^https:\/\//.test(e.url)||!e.outlet||!e.headline||!e.topicJa||!e.topicEn)
+    if((e.date!=="undated"&&!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(e.date))||!known.has(e.kind)||!/^https:\/\//.test(e.url)||!e.outlet||!e.headline||!e.topicJa||!e.topicEn)
       throw new Error("Invalid media entry: "+JSON.stringify(e));
   }
   const updated={...files};
@@ -35,11 +37,11 @@ const render = (files,entries)=>{
       updated[path]=addNav(updated[path]);
     }
     const row=(e,compact)=>{
-      const date=esc(e.date), topic=esc(ja?e.topicJa:e.topicEn), outlet=esc(e.outlet), headline=esc(e.headline);
+      const date=esc(e.date), dateMarkup=e.date==="undated"?`<span class="media-undated">${t("掲載日不明","Date unknown")}</span>`:`<time datetime="${date}">${date}</time>`, topic=esc(ja?e.topicJa:e.topicEn), outlet=esc(e.outlet), headline=esc(e.headline);
       const category=categories[e.kind][lang], kind=esc(e.kind);
       const search=esc([e.outlet,e.headline,e.topicJa,e.topicEn,e.date,categories[e.kind].ja,categories[e.kind].en].join(" "));
       const linkNote=e.kind==="archive"?t("掲載記録を見る","View coverage record"):t("記事を見る","Read / view");
-      return `<li class="media-row"${compact?"":` data-media-entry data-kind="${kind}" data-date="${date}" data-search="${search}"`}><time datetime="${date}">${date}</time><div class="media-content"><p class="media-meta"><span class="media-outlet">${outlet}</span><span class="media-kind">${esc(category)}</span></p>${compact?`<a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${topic} <span aria-hidden="true">↗</span></a><p class="media-topic">${headline}</p>`:`<h3><a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${headline} <span aria-hidden="true">↗</span></a></h3><p class="media-topic">${topic}</p>${e.kind==="archive"?`<p class="media-source-note">${t("当時の紙面の掲載記録。リンク先は大学等の確認資料です。","Contemporary print record; the link leads to the confirming institutional archive, not the original newspaper article.")}</p>`:""}${e.noteJa&&e.noteEn?`<p class="media-source-note">${esc(ja?e.noteJa:e.noteEn)}</p>`:""}`}</div></li>`;
+      return `<li class="media-row"${compact?"":` data-media-entry data-kind="${kind}" data-date="${date}" data-search="${search}"`}>${dateMarkup}<div class="media-content"><p class="media-meta"><span class="media-outlet">${outlet}</span><span class="media-kind">${esc(category)}</span></p>${compact?`<a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${topic} <span aria-hidden="true">↗</span></a><p class="media-topic">${headline}</p>`:`<h3><a class="media-headline" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${headline} <span aria-hidden="true">↗</span></a></h3><p class="media-topic">${topic}</p>${e.kind==="archive"?`<p class="media-source-note">${t("当時の紙面の掲載記録。リンク先は大学等の確認資料です。","Contemporary print record; the link leads to the confirming institutional archive, not the original newspaper article.")}</p>`:""}${e.noteJa&&e.noteEn?`<p class="media-source-note">${esc(ja?e.noteJa:e.noteEn)}</p>`:""}`}</div></li>`;
     };
     // Keep all current-year coverage (including every distinct recent report), plus
     // the previous year's coverage to keep a useful continuous news timeline.
@@ -69,7 +71,7 @@ const render = (files,entries)=>{
       .replace(/href="index\.html" aria-current="page"/,'href="index.html"').replace(/href="media\.html">([^<]+)<\/a>/,`href="media.html" aria-current="page">$1</a>`)
       .replace(/(<div class="language-switch"[\s\S]*?<\/div>)/,match=>match.replace(/href="(en\/|\.\.\/)?index\.html"/g,'href="$1media.html"'));
     const footer=template.slice(template.indexOf("<footer "));
-    const years=[...new Set(all.map(e=>e.date.slice(0,4)))];
+    const years=[...new Set(all.map(yearKey))]; const yearLabel=y=>y==="undated"?t("掲載日不明","Date unknown"):y;
     const countText=t(`${all.length} 件`,`${all.length} entries`);
     updated[prefix+"media.html"]=top+`<main id="main" class="site-main page-media">
 <section class="wrap media-archive" aria-labelledby="media-heading">
@@ -78,12 +80,12 @@ const render = (files,entries)=>{
 <p class="media-intro muted">${t("元記事へのリンクを掲載しています。紙面のみで確認できた記事は、掲載記録へのリンクを付けています。リンク先に閲覧制限がある場合があります。確認できたものから随時追加します。","Links lead to the original coverage where available; print-only records link to the archive confirming publication. Some sources may be paywalled or access-restricted. This archive is updated as further records are confirmed.")}</p>
 <div class="media-filter" data-media-controls hidden>
 <label>${t("キーワード","Keyword")}<input data-media-search type="search" placeholder="${t("研究テーマ・媒体名など","Research topic, outlet, etc.")}" autocomplete="off"></label>
-<label>${t("年","Year")}<select data-media-year><option value="">${t("すべての年","All years")}</option>${years.map(y=>`<option value="${y}">${y}</option>`).join("")}</select></label>
+<label>${t("年","Year")}<select data-media-year><option value="">${t("すべての年","All years")}</option>${years.map(y=>`<option value="${y}">${yearLabel(y)}</option>`).join("")}</select></label>
 <label>${t("種類","Type")}<select data-media-category><option value="">${t("すべての種類","All types")}</option>${Object.entries(categories).filter(([k])=>k!=="activity"&&all.some(e=>e.kind===k)).map(([k,v])=>`<option value="${k}">${esc(v[lang])}</option>`).join("")}</select></label>
 <button class="media-clear" type="button" data-media-clear>${t("リセット","Clear filters")}</button>
 </div>
 <p class="media-count" data-media-count role="status" aria-live="polite" data-count-suffix="${t(" 件"," entries")}">${countText}</p>
-<div class="media-groups">${years.map(y=>`<section class="media-year" data-media-group aria-labelledby="media-${y}"><h2 id="media-${y}">${y}</h2><ol class="media-archive-list">${all.filter(e=>e.date.startsWith(y)).map(e=>row(e,false)).join("\n")}</ol></section>`).join("\n")}</div>
+<div class="media-groups">${years.map(y=>`<section class="media-year" data-media-group aria-labelledby="media-${y}"><h2 id="media-${y}">${yearLabel(y)}</h2><ol class="media-archive-list">${all.filter(e=>yearKey(e)===y).map(e=>row(e,false)).join("\n")}</ol></section>`).join("\n")}</div>
 <p class="media-empty" data-media-empty hidden>${t("該当する記事がありません。別のキーワードや条件をお試しください。","No matching entries. Try another keyword or change the filters.")}</p>
 <p class="media-archive-footer"><a href="index.html">${t("ホームに戻る","Back to home")} ↗</a><a href="https://www.instagram.com/kano.kyushu.lab/" target="_blank" rel="noopener noreferrer">${t("研究室のInstagram","Lab Instagram")} ↗</a></p>
 </section></main>

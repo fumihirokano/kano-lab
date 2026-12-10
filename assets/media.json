@@ -741,6 +741,28 @@
     "topicEn": "Art and chimpanzees"
   },
   {
+    "date": "2018-11",
+    "outlet": "岩波書店『科学』",
+    "headline": "映画監督，模型職人，大工に加えて研究者",
+    "url": "https://tanemaki.iwanami.co.jp/posts/1381",
+    "kind": "outreach",
+    "topicJa": "類人猿の映画制作と認知研究",
+    "topicEn": "Filmmaking and ape cognition",
+    "noteJa": "出版社の目次に掲載。",
+    "noteEn": "Listed in the publisher’s table of contents."
+  },
+  {
+    "date": "2018-11",
+    "outlet": "岩波書店『科学』",
+    "headline": "顔の温度で調べるチンパンジーの感情",
+    "url": "https://tanemaki.iwanami.co.jp/posts/1381",
+    "kind": "outreach",
+    "topicJa": "チンパンジーの感情と顔の温度",
+    "topicEn": "Chimpanzee emotions and facial temperature",
+    "noteJa": "佐藤侑太郎・狩野文浩・平田聡による解説。出版社の目次に掲載。",
+    "noteEn": "Outreach article by Yutaro Sato, Fumihiro Kano and Satoshi Hirata; listed in the publisher’s table of contents."
+  },
+  {
     "date": "2018-09-11",
     "outlet": "The Scientist",
     "headline": "Image of the Day: Flying High",
@@ -757,6 +779,17 @@
     "kind": "media",
     "topicJa": "ハトの飛行中の視線",
     "topicEn": "Visual attention in free-flying pigeons"
+  },
+  {
+    "date": "2018-09",
+    "outlet": "雑誌『モンキー』3巻2号",
+    "headline": "空を飛ぶ鳥の視点を得る",
+    "url": "https://jmcpublish.base.shop/items/133966195",
+    "kind": "outreach",
+    "topicJa": "ハトの飛行中の視線",
+    "topicEn": "Visual attention in free-flying pigeons",
+    "noteJa": "出版社の目次に掲載。",
+    "noteEn": "Listed in the publisher’s table of contents."
   },
   {
     "date": "2018-02-11",
@@ -1075,6 +1108,17 @@
     "kind": "media",
     "topicJa": "映画を見た類人猿の長期記憶",
     "topicEn": "Great apes’ long-term memory of films"
+  },
+  {
+    "date": "2015-10-05",
+    "outlet": "The New York Times",
+    "headline": "Science Filmmaking to Test Ape Memory",
+    "url": "https://www.nytimes.com/2015/10/05/science/science-filmmaking-to-test-ape-memory.html",
+    "kind": "media",
+    "topicJa": "映画を見た類人猿の長期記憶",
+    "topicEn": "Great apes’ long-term memory of films",
+    "noteJa": "C-ENGINEの狩野文浩研究者紹介にて原記事URLと見出しを確認（閲覧制限の場合あり）。",
+    "noteEn": "Headline and original article URL confirmed by Kano’s C-ENGINE profile; access may be restricted."
   },
   {
     "date": "2015-10",
@@ -1448,5 +1492,16 @@
     "kind": "outreach",
     "topicJa": "初期のアイトラッキング",
     "topicEn": "Early eye tracking"
+  },
+  {
+    "date": "undated",
+    "outlet": "産学協働イノベーション人材育成協議会（C-ENGINE）",
+    "headline": "目は口ほどにモノをいう最新テクノロジーで動物の認知感情を捉える",
+    "url": "https://www.c-engine.org/company-2/first-contact/researcher/fumihiro-kano/",
+    "kind": "profile",
+    "topicJa": "アイトラッキングと動物の認知感情",
+    "topicEn": "Eye tracking and animal cognition and emotion",
+    "noteJa": "掲載日の記載がありません。京都大学熊本サンクチュアリ在籍時の研究者紹介です。",
+    "noteEn": "No publication date is shown; a profile from Kano’s time at Kyoto University’s Kumamoto Sanctuary."
   }
 ]
