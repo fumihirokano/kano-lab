@@ -114,3 +114,49 @@ document.querySelectorAll('[data-field-motion]').forEach(video => {
   }
   updateButton();
 });
+
+/* Media archive: progressive enhancement. All entries are available without JS. */
+{
+  const matchesMedia = (entry,query,year,kind)=>{
+  const normalize=value=>String(value??"").normalize("NFKC").toLocaleLowerCase();
+  const words=normalize(query).split(/\s+/).filter(Boolean);
+  return (!year||String(entry.date).startsWith(year))&&(!kind||entry.kind===kind)&&words.every(w=>normalize(entry.search).includes(w));
+};
+  const controls = document.querySelector('[data-media-controls]');
+  if (controls) {
+    const search = controls.querySelector('[data-media-search]');
+    const year = controls.querySelector('[data-media-year]');
+    const category = controls.querySelector('[data-media-category]');
+    const clear = controls.querySelector('[data-media-clear]');
+    const groups = [...document.querySelectorAll('[data-media-group]')];
+    const count = document.querySelector('[data-media-count]');
+    const empty = document.querySelector('[data-media-empty]');
+    const apply = () => {
+      let visible = 0;
+      groups.forEach(group => {
+        let groupCount = 0;
+        group.querySelectorAll('[data-media-entry]').forEach(entry => {
+          const show = matchesMedia(entry.dataset, search.value, year.value, category.value);
+          entry.hidden = !show;
+          if (show) groupCount++;
+        });
+        group.hidden = groupCount === 0;
+        visible += groupCount;
+      });
+      count.textContent = visible + count.dataset.countSuffix;
+      empty.hidden = visible !== 0;
+    };
+    controls.hidden = false;
+    search.addEventListener('input', apply);
+    year.addEventListener('change', apply);
+    category.addEventListener('change', apply);
+    clear.addEventListener('click', () => {
+      search.value = '';
+      year.value = '';
+      category.value = '';
+      apply();
+      search.focus();
+    });
+    apply();
+  }
+}
