@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-10",
+    "outlet": "Süddeutsche Zeitung",
+    "headline": "Tauben, die auf Tauben schauen",
+    "url": "https://www.sueddeutsche.de/wissen/tauben-verhaltensbiologie-schwarmverhalten-li.3594252",
+    "kind": "media",
+    "topicJa": "ハトの視線による危険情報伝達",
+    "topicEn": "Predator information via gaze in pigeons",
+    "noteJa": "本文は一部のみ公開。",
+    "noteEn": "Full article access may require a subscription."
+  },
+  {
+    "date": "2026-12-09",
+    "outlet": "SWR Aktuell",
+    "headline": "Studie aus Konstanz zeigt: Tauben warnen sich mit einem Blick vor Gefahren",
+    "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/tauben-erkennen-gefahr-im-schwarm-durch-blickfolgen-100.html",
+    "kind": "media",
+    "topicJa": "ハトの視線による危険情報伝達",
+    "topicEn": "Predator information via gaze in pigeons"
+  },
+  {
+    "date": "2026-12-09",
+    "outlet": "ORF Ö1",
+    "headline": "Achtung, Feind im Anflug: Tauben warnen einander mit Blicken",
+    "url": "https://oe1.orf.at/programm/20261209/852180/Raeuchertradition-Blickwarnung",
+    "kind": "broadcast",
+    "topicJa": "ハトの視線による危険情報伝達",
+    "topicEn": "Predator information via gaze in pigeons",
+    "noteJa": "ラジオ番組『Wissen aktuell』の放送記録。",
+    "noteEn": "Broadcast record for the radio programme Wissen aktuell."
+  },
+  {
     "date": "2026-12-09",
     "outlet": "The Washington Post",
     "headline": "Pigeons notice when friends spot a threat",
