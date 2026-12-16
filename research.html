@@ -19,6 +19,11 @@
 .page-research .cv-project-grid>article{min-width:0}
 .page-research .film-controls a,.page-research .research-jump strong{overflow-wrap:anywhere}
 @media(max-width:620px){.page-research .research-jump{grid-template-columns:1fr;gap:8px;margin-bottom:1.8rem}.page-research .research-jump>a{flex-direction:row;align-items:center;justify-content:space-between;gap:.65rem;padding:10px 12px}.research-jump small{text-align:right}.page-research .research-index-head{padding:15px 16px}}
+/* Keep the research index in document flow: the mobile site menu styles target nav elements. */
+@media(max-width:680px){
+  .page-research .research-jump{position:static;z-index:auto;grid-template-columns:minmax(0,1fr);gap:8px;align-items:stretch;padding:0;background:transparent;box-shadow:none}
+  .page-research .research-jump>a{min-width:0}
+}
 </style>
 </head><body>
 <a class="skip" href="#main">本文へ移動</a>
