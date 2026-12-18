@@ -113,7 +113,7 @@
     "url": "https://doi.org/10.1038/s44271-026-00523-7",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": false
+    "representative": true
   },
   {
     "year": 2026,
@@ -316,7 +316,7 @@
     "url": "https://doi.org/10.1073/pnas.2304903120",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": true
+    "representative": false
   },
   {
     "year": 2023,
@@ -955,7 +955,7 @@
     "url": "https://doi.org/10.1371/journal.pone.0059785",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": true
+    "representative": false
   },
   {
     "year": 2013,
@@ -1112,7 +1112,7 @@
     "url": "https://doi.org/10.1098/rspb.2008.1811",
     "publication_type": "Journal article",
     "author_list_complete": true,
-    "representative": false
+    "representative": true
   },
   {
     "year": 2008,
