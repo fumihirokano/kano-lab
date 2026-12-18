@@ -192,6 +192,21 @@
   },
   {
     "year": 2024,
+    "title": "若手霊長類学者からみたフランス・ドゥ・バールさんへの追悼",
+    "authors_display": "Fumihiro Kano",
+    "journal": "Primate Research",
+    "volume": "40",
+    "issue": "1",
+    "pages_or_article_number": "40.011",
+    "doi": "10.2354/psj.40.011",
+    "url": "https://doi.org/10.2354/psj.40.011",
+    "publication_type": "Tribute",
+    "author_list_complete": true,
+    "representative": false,
+    "language": "ja"
+  },
+  {
+    "year": 2024,
     "title": "Gaze tracking of large-billed crows (Corvus macrorhynchos) in a motion capture system",
     "authors_display": "Akihiro Itahara, Fumihiro Kano",
     "journal": "Journal of Experimental Biology",
@@ -586,6 +601,21 @@
   },
   {
     "year": 2019,
+    "title": "怪我をした他者にたいするチンパンジーの心のはたらき",
+    "authors_display": "Yutaro Sato, Satoshi Hirata, Fumihiro Kano",
+    "journal": "Kagaku",
+    "volume": "89",
+    "issue": "10",
+    "pages_or_article_number": "882–883",
+    "doi": null,
+    "url": "https://www.wrc.kyoto-u.ac.jp/ja/publications/YutaroSato/kagaku214.html",
+    "publication_type": "Research commentary",
+    "author_list_complete": true,
+    "representative": false,
+    "language": "ja"
+  },
+  {
+    "year": 2019,
     "title": "What are flying birds looking at? New challenges in the use of cutting-edge sensor technologies to study bird gaze",
     "authors_display": "Fumihiro Kano",
     "journal": "Japanese Journal of Animal Psychology",
@@ -653,6 +683,36 @@
     "publication_type": "Journal article",
     "author_list_complete": true,
     "representative": false
+  },
+  {
+    "year": 2018,
+    "title": "顔の温度で調べるチンパンジーの感情",
+    "authors_display": "Yutaro Sato, Fumihiro Kano, Satoshi Hirata",
+    "journal": "Kagaku",
+    "volume": "88",
+    "issue": "11",
+    "pages_or_article_number": "1129–1131",
+    "doi": null,
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201802223539237771",
+    "publication_type": "Research commentary",
+    "author_list_complete": true,
+    "representative": false,
+    "language": "ja"
+  },
+  {
+    "year": 2018,
+    "title": "映画監督，模型職人，大工に加えて研究者",
+    "authors_display": "Fumihiro Kano",
+    "journal": "Kagaku",
+    "volume": "88",
+    "issue": "11",
+    "pages_or_article_number": null,
+    "doi": null,
+    "url": "https://tanemaki.iwanami.co.jp/posts/1381",
+    "publication_type": "Column",
+    "author_list_complete": true,
+    "representative": false,
+    "language": "ja"
   },
   {
     "year": 2018,
@@ -727,6 +787,21 @@
     "representative": false,
     "display_note_ja": "日本語の書籍章。ページ範囲は未確認のため省略しています。",
     "display_note_en": "Japanese-language chapter. Pagination is not yet confirmed; the English title is the author-provided translation."
+  },
+  {
+    "year": 2017,
+    "title": "他者の心を読む類人猿",
+    "authors_display": "Fumihiro Kano, Satoshi Hirata",
+    "journal": "Kagaku",
+    "volume": "87",
+    "issue": "1",
+    "pages_or_article_number": null,
+    "doi": null,
+    "url": "https://www.wrc.kyoto-u.ac.jp/ja/publications/FumihiroKano/kagaku181.html",
+    "publication_type": "Research commentary",
+    "author_list_complete": true,
+    "representative": false,
+    "language": "ja"
   },
   {
     "year": 2017,
